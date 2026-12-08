@@ -5,6 +5,8 @@ tower** and a **receiver (RX) in a car** driving through the streets. While the 
 direct path, the reflections from building walls and the diffraction over building edges, and shows live how the
 delayed copies of the signal add up at the receiving antenna, which causes the familiar **multipath fading**.
 
+### ▶ [Run the simulator in your browser](https://neo2ghost.github.io/RF-multipath-propagation-3D-simulator/)
+
 It was made, in simplified form, as a teaching aid for my students of **Radio Electronics** and **Radio Technology**
 at VŠB – Technical University of Ostrava.
 
@@ -52,7 +54,9 @@ interference and fading, and it is not a planning tool.
 
 ## How to run it
 
-No installation is needed. **Download [`RF-multipath-propagation.html`](RF-multipath-propagation.html)** (about 12 MB;
+**Online:** just open **https://neo2ghost.github.io/RF-multipath-propagation-3D-simulator/** (the 12 MB page takes a few seconds to load).
+
+**Offline:** no installation is needed. **Download [`RF-multipath-propagation.html`](RF-multipath-propagation.html)** (about 12 MB;
 the 3D scene and the [three.js](https://threejs.org) library are embedded) and open it in a current web browser
 (Chrome, Edge or Firefox). It works offline.
 
@@ -90,9 +94,13 @@ scene runs in a loop and the camera is yours.
 Interaktivní 3D simulátor vícecestného šíření rádiového signálu ve městě. Vysílač (TX) je na věži, přijímač (RX)
 v jedoucím autě. Simulátor ukazuje přímou cestu, odrazy od stěn budov a ohyb přes hrany budov. Živé grafy ukazují
 fázový posun, součet signálů na anténě, historii RSSI (únik signálu) a zpoždění jednotlivých cest. Stačí stáhnout soubor
-`RF-multipath-propagation.html` a otevřít ho v prohlížeči, nic se neinstaluje.
+`RF-multipath-propagation.html` a otevřít ho v prohlížeči, nic se neinstaluje, nebo ho spustit rovnou online: https://neo2ghost.github.io/RF-multipath-propagation-3D-simulator/
 
 ## Author
 
 Created by **Martin Tomis** + AI
 Katedra telekomunikační techniky (Department of Telecommunications), FEI, VŠB – Technical University of Ostrava
+
+## License
+
+[MIT](LICENSE). The embedded [three.js](https://threejs.org) library is under its own MIT license.
