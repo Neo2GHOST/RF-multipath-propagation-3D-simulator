@@ -1,3 +1,5 @@
+> 🆕 **New extended version: [RF Multipath Propagation 3D Simulator v2](https://github.com/Neo2GHOST/RF-multipath-propagation-3D-simulator-v2)** — a 4× bigger city, 8 propagation types, each with its own colour and equation (Fresnel, UTD, double diffraction, scattering), 6 levels of detail and a choice of frequency. [▶ Run v2 in your browser](https://neo2ghost.github.io/RF-multipath-propagation-3D-simulator-v2/)
+
 # RF Multipath Propagation 3D Simulator — see how radio waves bounce through a city
 
 An interactive **3D simulator of multipath radio propagation** in a small city: a **stationary transmitter (TX) on a
